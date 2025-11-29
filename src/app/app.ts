@@ -10,4 +10,14 @@ import { CommonModule } from '@angular/common';
 })
 export class App {
   protected readonly title = signal('cicero_portfolio');
+  protected readonly currentYear = new Date().getFullYear();
+  protected readonly isMenuOpen = signal(false);
+
+  protected toggleMenu() {
+    this.isMenuOpen.set(!this.isMenuOpen());
+  }
+
+  protected closeMenu() {
+    this.isMenuOpen.set(false);
+  }
 }
