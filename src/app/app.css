@@ -123,7 +123,7 @@
 
 /* Hero Section */
 .hero {
-  min-height: 100vh;
+  min-height: 70vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -133,7 +133,7 @@
 .hero-content {
   max-width: 900px;
   width: 100%;
-  text-align: center;
+  text-align: left;
   animation: fadeIn 0.8s ease-out;
 }
 
@@ -163,7 +163,7 @@
   color: #a0a0a0;
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 0.5rem;
   flex-wrap: wrap;
 }
@@ -274,7 +274,11 @@
 }
 
 @keyframes bounce {
-  0%, 20%, 50%, 80%, 100% {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
     transform: translateY(0);
   }
   40% {
@@ -287,6 +291,14 @@
 
 /* Responsive Design */
 @media (min-width: 640px) {
+  .hero {
+    min-height: 100vh;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
   .hero-greeting {
     font-size: 1rem;
   }
@@ -297,6 +309,7 @@
 
   .hero-subtitle {
     font-size: 1.5rem;
+    justify-content: center;
   }
 
   .hero-bio {
@@ -366,7 +379,7 @@
 
 /* Section Styles */
 .section {
-  padding: 5rem 1rem;
+  padding: 3rem 1rem;
   scroll-margin-top: 64px;
 }
 
@@ -383,22 +396,8 @@
   font-size: 2rem;
   font-weight: 700;
   color: #f5f5f5;
-  text-align: center;
-  margin-bottom: 3rem;
-  position: relative;
-  padding-bottom: 1rem;
-}
-
-.section-title::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 60px;
-  height: 3px;
-  background: #3b82f6;
-  border-radius: 2px;
+  text-align: left;
+  margin-bottom: 2rem;
 }
 
 /* About Section */
@@ -505,6 +504,8 @@
 @media (min-width: 640px) {
   .section-title {
     font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
   }
 
   .about-paragraph {
@@ -934,13 +935,16 @@
 }
 
 @keyframes heartbeat {
-  0%, 100% {
+  0%,
+  100% {
     transform: scale(1);
   }
-  10%, 30% {
+  10%,
+  30% {
     transform: scale(1.1);
   }
-  20%, 40% {
+  20%,
+  40% {
     transform: scale(1);
   }
 }
